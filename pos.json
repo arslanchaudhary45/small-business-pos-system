@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Chai (cup)",
+      "price": 80.0,
+      "stock": 120
+    },
+    {
+      "id": 2,
+      "name": "Paratha",
+      "price": 150.0,
+      "stock": 60
+    },
+    {
+      "id": 3,
+      "name": "Biryani plate",
+      "price": 350.0,
+      "stock": 25
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "invoice_no": "INV-20261127-001",
+      "product_id": 1,
+      "quantity": 4,
+      "unit_price": 80.0,
+      "total": 320.0,
+      "payment_method": "cash",
+      "date": "2026-11-27"
+    },
+    {
+      "id": 2,
+      "invoice_no": "INV-20261127-001",
+      "product_id": 2,
+      "quantity": 2,
+      "unit_price": 150.0,
+      "total": 300.0,
+      "payment_method": "cash",
+      "date": "2026-11-27"
+    }
+  ]
+}

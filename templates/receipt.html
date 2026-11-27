@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+  <h2>Receipt {{ invoice_no }}</h2>
+  <table>
+    <thead><tr><th>Item</th><th>Qty</th><th class="num">Unit price</th><th class="num">Total</th></tr></thead>
+    <tbody>
+      {% for r in rows %}
+      <tr><td>{{ r.product_name }}</td><td>{{ r.quantity }}</td><td class="num">{{ '%.2f'|format(r.unit_price) }}</td><td class="num">{{ '%.2f'|format(r.total) }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p><strong>Total: Rs {{ '%.2f'|format(total) }}</strong></p>
+  <a class="btn secondary" href="{{ url_for('index') }}">Back</a>
+</div>
+{% endblock %}
